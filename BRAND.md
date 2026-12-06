@@ -10,7 +10,7 @@ Huurbaken is a fictional German property buyer. All company details and visual a
 | Petrol light | `#37636C` | Secondary brand surfaces                                      |
 | Petrol pale  | `#DCE8E8` | Soft informational backgrounds                                |
 | Amber        | `#F2A93B` | Decorative highlights and indicators; avoid for text on cream |
-| Amber text   | `#A65B00` | Accessible amber-family text and icons on cream               |
+| Amber text   | `#935000` | Accessible amber-family text on cream and pale petrol         |
 | Amber pale   | `#FBE8C6` | Warm highlight backgrounds                                    |
 | Cream        | `#F7F3EC` | Main page background                                          |
 | Cream dark   | `#E9E1D5` | Borders and subtle panels                                     |
@@ -21,7 +21,7 @@ Huurbaken is a fictional German property buyer. All company details and visual a
 | Error        | `#A52B2B` | Error text and icons                                          |
 | Error pale   | `#F8E5E2` | Error message backgrounds                                     |
 
-Text contrast was checked against WCAG 2.2 AA thresholds: 4.5:1 for normal text and 3:1 for large text. Ink, muted ink, petrol, amber text, success, and error exceed 4.5:1 on cream. Amber `#F2A93B` on cream is approximately 1.9:1, so it is reserved for non-text accents; use `#A65B00` for text. On colored/pale surfaces, use ink or petrol on pale tints, and white or cream on petrol.
+Text contrast was checked against WCAG 2.2 AA thresholds: 4.5:1 for normal text and 3:1 for large text. Ink, muted ink, petrol, amber text, success, and error exceed 4.5:1 on cream. Amber `#F2A93B` on cream is approximately 1.8:1, so it is reserved for non-text accents; use `#935000` for text. Amber text also exceeds 4.5:1 on the pale petrol tint. On dark petrol, use white or cream text. Focus uses a two-tone ink and cream indicator to stay visible across both light and dark surfaces.
 
 ## Typography
 
