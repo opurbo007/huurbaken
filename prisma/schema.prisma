@@ -7,3 +7,52 @@ datasource db {
   url       = env("DATABASE_URL")
   directUrl = env("DIRECT_URL")
 }
+
+enum LeadLocale {
+  NL
+  EN
+}
+
+enum PropertyType {
+  SINGLE_FAMILY
+  APARTMENT_BUILDING
+  MIXED_USE
+  PORTFOLIO
+}
+
+enum ContactTime {
+  MORNING
+  AFTERNOON
+  EVENING
+  ANYTIME
+}
+
+model Lead {
+  id           String       @id @default(cuid())
+  locale       LeadLocale
+  address      String
+  postcode     String
+  city         String
+  propertyType PropertyType
+  units        Int
+  isRented     Boolean
+  sizeM2       Int?
+  monthlyRent  Int?
+  notes        String?
+  name         String
+  email        String
+  phone        String
+  contactTime  ContactTime
+  consent      Boolean
+  consentAt    DateTime
+  sourcePage   String?
+  utmSource    String?
+  utmMedium    String?
+  utmCampaign  String?
+  ipHash       String?
+  createdAt    DateTime     @default(now())
+
+  @@index([createdAt])
+  @@index([email])
+  @@index([ipHash])
+}
