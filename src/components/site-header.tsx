@@ -64,7 +64,7 @@ export function SiteHeader() {
         </nav>
         <div className="hidden items-center gap-3 lg:flex">
           <LanguageSwitcher />
-          <ButtonLink href="/#contact">{header("cta")}</ButtonLink>
+          <ButtonLink href="/contact">{header("cta")}</ButtonLink>
         </div>
         <MobileMenu />
       </Container>
