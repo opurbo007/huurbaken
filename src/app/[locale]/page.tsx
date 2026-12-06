@@ -1,33 +1,58 @@
-import { useTranslations } from "next-intl";
-import { Link } from "@/i18n/routing";
+import type { Metadata } from "next";
+import { hasLocale } from "next-intl";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { notFound } from "next/navigation";
+import { HomePageContent } from "@/components/home-page";
+import { routing } from "@/i18n/routing";
 
-export default function HomePage() {
-  const t = useTranslations("home");
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "metadata" });
 
-  return (
-    <main className="mx-auto flex min-h-screen w-full max-w-5xl flex-col px-6 py-8 sm:py-12">
-      <header className="flex items-center justify-between">
-        <p className="font-medium text-petrol">Huurbaken</p>
-        <nav
-          aria-label={t("languageNavigation")}
-          className="flex gap-3 text-sm"
-        >
-          <Link href="/" locale="nl" hrefLang="nl" lang="nl">
-            Nederlands
-          </Link>
-          <Link href="/" locale="en" hrefLang="en" lang="en">
-            English
-          </Link>
-        </nav>
-      </header>
-      <section className="flex flex-1 flex-col justify-center gap-6 py-16">
-        <h1 className="max-w-3xl text-5xl font-semibold text-ink sm:text-6xl">
-          {t("title")}
-        </h1>
-        <p className="max-w-2xl text-lg leading-8 text-ink-muted">
-          {t("description")}
-        </p>
-      </section>
-    </main>
-  );
+  return {
+    title: t("title"),
+    description: t("description"),
+    openGraph: {
+      title: t("title"),
+      description: t("description"),
+      type: "website",
+      locale: locale === "nl" ? "nl_NL" : "en_GB",
+      url: `/${locale}`,
+      images: [
+        {
+          url: `/${locale}/opengraph-image`,
+          alt:
+            locale === "nl"
+              ? "Huurbaken — een zorgvuldig gesprek over uw verhuurde pand"
+              : "Huurbaken — a considered conversation about your rented property",
+        },
+      ],
+    },
+    alternates: {
+      canonical: `/${locale}`,
+      languages: Object.fromEntries(
+        routing.locales.map((supportedLocale) => [
+          supportedLocale,
+          `/${supportedLocale}`,
+        ]),
+      ),
+    },
+  };
+}
+
+export default async function HomePage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
+  setRequestLocale(locale);
+  return <HomePageContent locale={locale} />;
 }
