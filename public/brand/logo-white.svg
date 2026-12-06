@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Huurbaken</title>
+  <g transform="translate(8 8)">
+    <path d="M9 30.5 32 11l23 19.5v25H9v-25Z" fill="#F7F3EC" stroke="#F7F3EC" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M25 55.5V39h14v16.5M18 31l14-12 14 12" stroke="#0B3C49" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M32 7v8M24 7h16" stroke="#F2A93B" stroke-width="4" stroke-linecap="round"/>
+    <path d="m20 4 6 3m18-3-6 3" stroke="#F2A93B" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="32" cy="7" r="3" fill="#F2A93B"/>
+  </g>
+  <text x="82" y="55" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.5">Huurbaken</text>
+</svg>
