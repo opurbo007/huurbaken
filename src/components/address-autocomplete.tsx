@@ -13,6 +13,13 @@ type AddressSuggestion = {
   label: string;
 };
 
+type LookupState = {
+  query: string;
+  suggestions: AddressSuggestion[];
+  isLoading: boolean;
+  hasError: boolean;
+};
+
 type AddressAutocompleteProps = {
   label: string;
   hint: string;
@@ -32,33 +39,34 @@ export function AddressAutocomplete({
 }: AddressAutocompleteProps) {
   const locale = useLocale();
   const t = useTranslations("leadForm.addressSuggestions");
-  const [suggestions, setSuggestions] = useState<AddressSuggestion[]>([]);
+  const [lookup, setLookup] = useState<LookupState>({
+    query: "",
+    suggestions: [],
+    isLoading: false,
+    hasError: false,
+  });
   const [activeIndex, setActiveIndex] = useState(-1);
   const [isOpen, setIsOpen] = useState(false);
-  const [isLoading, setIsLoading] = useState(false);
-  const [hasError, setHasError] = useState(false);
   const selectedAddress = useRef<string | null>(null);
+  const query = value.trim();
+  const suggestions =
+    query.length >= 3 && lookup.query === query ? lookup.suggestions : [];
+  const isLoading =
+    query.length >= 3 && lookup.query === query && lookup.isLoading;
+  const hasError =
+    query.length >= 3 && lookup.query === query && lookup.hasError;
 
   useEffect(() => {
-    const query = value.trim();
     if (selectedAddress.current === query) {
       selectedAddress.current = null;
-      setSuggestions([]);
-      setIsLoading(false);
       return;
     }
 
-    if (query.length < 3) {
-      setSuggestions([]);
-      setIsLoading(false);
-      setHasError(false);
-      return;
-    }
+    if (query.length < 3) return;
 
     const controller = new AbortController();
     const timeout = window.setTimeout(async () => {
-      setIsLoading(true);
-      setHasError(false);
+      setLookup({ query, suggestions: [], isLoading: true, hasError: false });
 
       try {
         const params = new URLSearchParams({ q: query, locale });
@@ -71,17 +79,24 @@ export function AddressAutocomplete({
         const result = (await response.json()) as {
           suggestions?: AddressSuggestion[];
         };
-        setSuggestions(result.suggestions ?? []);
+        setLookup({
+          query,
+          suggestions: result.suggestions ?? [],
+          isLoading: false,
+          hasError: false,
+        });
         setActiveIndex(-1);
         setIsOpen(true);
       } catch {
         if (!controller.signal.aborted) {
-          setSuggestions([]);
-          setHasError(true);
+          setLookup({
+            query,
+            suggestions: [],
+            isLoading: false,
+            hasError: true,
+          });
           setIsOpen(true);
         }
-      } finally {
-        if (!controller.signal.aborted) setIsLoading(false);
       }
     }, 350);
 
@@ -93,6 +108,12 @@ export function AddressAutocomplete({
 
   function chooseSuggestion(suggestion: AddressSuggestion) {
     selectedAddress.current = suggestion.address.trim();
+    setLookup({
+      query: suggestion.address.trim(),
+      suggestions: [],
+      isLoading: false,
+      hasError: false,
+    });
     setValue("address", suggestion.address, {
       shouldDirty: true,
       shouldValidate: false,
@@ -110,7 +131,6 @@ export function AddressAutocomplete({
       });
     }
     setIsOpen(false);
-    setSuggestions([]);
     setActiveIndex(-1);
   }
 

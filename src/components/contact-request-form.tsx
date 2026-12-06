@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useLocale, useTranslations } from "next-intl";
-import { useForm } from "react-hook-form";
+import { useForm, useWatch } from "react-hook-form";
 import { Button } from "@/components/button";
 import { Card } from "@/components/card";
 import { Checkbox, Input, Select, Textarea } from "@/components/form-fields";
@@ -63,8 +63,8 @@ export function ContactRequestForm() {
   const {
     register,
     handleSubmit,
+    control,
     getValues,
-    watch,
     setError,
     setValue,
     clearErrors,
@@ -97,6 +97,7 @@ export function ContactRequestForm() {
       formStartedAt: 0,
     },
   });
+  const addressValue = useWatch({ control, name: "address" });
 
   useEffect(() => {
     setValue("formStartedAt", Date.now());
@@ -236,7 +237,7 @@ export function ContactRequestForm() {
               label={field("address.label")}
               hint={field("address.hint")}
               registration={register("address")}
-              value={watch("address")}
+              value={addressValue}
               setValue={setValue}
               error={errors.address?.message}
             />
