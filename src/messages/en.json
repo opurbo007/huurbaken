@@ -1,6 +1,482 @@
 {
-  "home": {
-    "title": "Sell your rented property with clarity and confidence.",
-    "description": "Huurbaken buys rented homes and buildings directly from their owners."
+  "metadata": {
+    "brandName": "Huurbaken",
+    "title": "Huurbaken | Sell your rented property",
+    "description": "Thinking about selling a rented home or building? Huurbaken speaks directly with property owners."
+  },
+  "accessibility": {
+    "skipToContent": "Skip to content",
+    "homeLink": "Huurbaken, go to homepage",
+    "brandLogo": "Huurbaken logo"
+  },
+  "header": {
+    "cta": "Request an offer",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menuHeading": "Navigation menu"
+  },
+  "navigation": {
+    "label": "Main navigation",
+    "home": "Home",
+    "approach": "How it works",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "languageSwitcher": {
+    "label": "Language",
+    "nl": "Dutch",
+    "en": "English",
+    "nlShort": "NL",
+    "enShort": "EN"
+  },
+  "homePage": {
+    "eyebrow": "For owners of rented property",
+    "heroTitle": "Thinking of selling while your property is still rented?",
+    "heroDescription": "Talk directly with Huurbaken about your home or building. We’ll take time to understand what matters to you and the people who live there.",
+    "heroCta": "Start with your address",
+    "quickForm": {
+      "title": "Start with the basics",
+      "description": "Share the property address and a phone number. You can add a little more context on the next page.",
+      "addressLabel": "Property address",
+      "phoneLabel": "Your phone number",
+      "submit": "Continue"
+    },
+    "images": {
+      "homeAlt": "Blue two-storey home with dark shutters and a small front garden.",
+      "homeCredit": "Photo: Idean Azad / Unsplash",
+      "apartmentsAlt": "Berlin residential building facade with concrete balconies and rows of windows.",
+      "apartmentsCredit": "Photo: Marcus Lenk / Unsplash",
+      "tenantsAlt": "Bright modern apartment building with balconies and stone cladding.",
+      "tenantsCredit": "Photo: Spl Interiors / Unsplash"
+    },
+    "trustFacts": {
+      "sectionLabel": "At a glance",
+      "response": {
+        "title": "Reply within one business day",
+        "description": "We’ll get back to you promptly."
+      },
+      "noFees": {
+        "title": "No fees",
+        "description": "An initial conversation and offer are free."
+      },
+      "fairPrice": {
+        "title": "A fair offer",
+        "description": "Based on the property and its rental situation."
+      },
+      "discreet": {
+        "title": "A discreet conversation",
+        "description": "We handle your details with care."
+      }
+    },
+    "steps": {
+      "eyebrow": "The process",
+      "title": "A few clear steps",
+      "description": "You set the pace. Nothing moves ahead unless you choose to.",
+      "sectionLabel": "The sale process",
+      "details": {
+        "title": "Tell us a little about it",
+        "description": "Share the address and how we can reach you."
+      },
+      "call": {
+        "title": "We’ll give you a call",
+        "description": "We’ll hear what you have in mind and what matters most."
+      },
+      "offer": {
+        "title": "Review an offer, with no obligation",
+        "description": "Take the time you need and decide whether you want to proceed."
+      },
+      "notary": {
+        "title": "Notary and payment",
+        "description": "If you agree, we coordinate the next steps around the notary and payment."
+      }
+    },
+    "propertyTypes": {
+      "eyebrow": "Properties we consider",
+      "title": "From one home to a portfolio",
+      "description": "We look at the whole picture: the buildings, the tenants and your plans as an owner.",
+      "singleFamily": {
+        "title": "Single-family homes",
+        "description": "A house you currently rent out."
+      },
+      "apartmentBuilding": {
+        "title": "Apartment buildings",
+        "description": "A building with several rented homes."
+      },
+      "mixedUse": {
+        "title": "Mixed-use buildings",
+        "description": "Homes alongside shops or workspaces."
+      },
+      "portfolio": {
+        "title": "Rented portfolios",
+        "description": "Several properties with tenants in place."
+      }
+    },
+    "benefits": {
+      "eyebrow": "With tenants in mind",
+      "title": "No need to turn everything upside down",
+      "description": "A rented property doesn’t have to be empty or freshly renovated before we can talk.",
+      "noRenovation": "No renovation needed before you get in touch.",
+      "noBroker": "Speak directly with the buyer, without a broker in the middle.",
+      "tenantsStay": "Tenants can stay in their homes; we take the existing rental situation into account."
+    },
+    "testimonials": {
+      "eyebrow": "A sense of the conversation",
+      "title": "What a sale discussion might feel like",
+      "fictionalNotice": "Fictional examples — these are not real customer reviews.",
+      "first": {
+        "quote": "I just wanted to understand my options at first. It helped to ask questions without feeling I had to make a decision on the spot.",
+        "attribution": "Fictional example · private landlord"
+      },
+      "second": {
+        "quote": "My tenants have been there for years. I wanted a buyer who understood the arrangement and was willing to talk it through openly.",
+        "attribution": "Fictional example · apartment building owner"
+      }
+    },
+    "faq": {
+      "eyebrow": "Questions, answered",
+      "title": "A few things you may be wondering",
+      "q1": {
+        "question": "Will Huurbaken consider a property with tenants?",
+        "answer": "Yes. We focus on homes and buildings that are already rented. We’ll first talk through how the property is used and what you’re looking for as its owner."
+      },
+      "q2": {
+        "question": "Would my tenants have to move out?",
+        "answer": "Our starting point is that tenants can stay. We discuss the current rental arrangement as part of the conversation and any next steps."
+      },
+      "q3": {
+        "question": "Do I need to renovate or empty the property first?",
+        "answer": "No. You can tell us about the property as it is today. Renovation or vacant possession isn’t a condition for an initial discussion."
+      },
+      "q4": {
+        "question": "Is there a charge for talking or receiving an offer?",
+        "answer": "No. An initial conversation and any offer are free and carry no obligation. Any independent advice or other services you choose are separate."
+      },
+      "q5": {
+        "question": "How do you work out an offer?",
+        "answer": "We consider the property, its condition and the rental situation, among other things. After an initial conversation, we can explain what information would help us prepare a considered offer."
+      },
+      "q6": {
+        "question": "When will I hear back?",
+        "answer": "We aim to contact you within one business day. If we miss you, we’ll try again later."
+      },
+      "q7": {
+        "question": "Am I expected to accept the offer?",
+        "answer": "No. You can review it in your own time and decide whether you want to continue. Nothing is agreed unless you choose to move forward."
+      },
+      "q8": {
+        "question": "What happens with the notary and payment?",
+        "answer": "If you decide to proceed, the transfer and payment arrangements are set out with the notary. We’ll explain the steps before anything is finalised."
+      }
+    },
+    "finalCta": {
+      "title": "Want to see what your options are?",
+      "description": "Leave a few details and we’ll arrange a relaxed, no-obligation conversation.",
+      "button": "Request an offer"
+    }
+  },
+  "contactPage": {
+    "title": "Tell us about your rented property | Huurbaken",
+    "description": "Share your details with Huurbaken to start a no-obligation conversation.",
+    "formHeading": "Tell us a little more about your property",
+    "detailsHeading": "Contact details",
+    "addressLabel": "Office address",
+    "companyName": "Huurbaken GmbH (fictional test data)",
+    "addressLine": "Musterstraße 18",
+    "cityLine": "10115 Berlin, Germany",
+    "phoneLabel": "Telephone",
+    "phoneValue": "+49 30 5550 1840",
+    "hoursLabel": "Opening hours",
+    "hoursValue": "Monday–Friday, 9:00 am–5:00 pm (CET)",
+    "fictionalDetails": "Company name, address, phone number and opening hours are fictional test data only."
+  },
+  "leadForm": {
+    "intro": "A few details will help us make the first conversation useful.",
+    "honeypotLabel": "Website",
+    "progressLabel": "Lead form progress",
+    "progress": "Step {current} of {total}",
+    "steps": {
+      "property": "Property",
+      "details": "Details",
+      "contact": "Your details"
+    },
+    "buttons": {
+      "back": "Back",
+      "next": "Continue",
+      "submit": "Send my enquiry",
+      "submitting": "Sending…"
+    },
+    "fields": {
+      "address": {
+        "label": "Street and house number",
+        "hint": "Enter the address of the property you’d like us to consider."
+      },
+      "postcode": {
+        "label": "Postcode"
+      },
+      "city": {
+        "label": "Town or city"
+      },
+      "propertyType": {
+        "label": "Property type",
+        "placeholder": "Choose a type",
+        "singleFamily": "Single-family home",
+        "apartmentBuilding": "Apartment building",
+        "mixedUse": "Homes and commercial space",
+        "portfolio": "Portfolio of properties"
+      },
+      "units": {
+        "label": "Number of homes or units",
+        "hint": "Enter 1 for a single home."
+      },
+      "isRented": {
+        "label": "Is the property currently rented?",
+        "placeholder": "Choose an answer",
+        "yes": "Yes",
+        "no": "No"
+      },
+      "sizeM2": {
+        "label": "Approximate size (m²)",
+        "hint": "A rough estimate is fine."
+      },
+      "monthlyRent": {
+        "label": "Total monthly rent (€)",
+        "hint": "Optional. If available, enter the monthly rent before utilities."
+      },
+      "notes": {
+        "label": "Anything else we should know?",
+        "hint": "Optional. Please share only what’s useful for an initial conversation."
+      },
+      "name": {
+        "label": "Your name"
+      },
+      "email": {
+        "label": "Email address"
+      },
+      "phone": {
+        "label": "Phone number"
+      },
+      "contactTime": {
+        "label": "When is a good time to call?",
+        "placeholder": "Choose a time",
+        "morning": "Morning",
+        "afternoon": "Afternoon",
+        "evening": "Evening",
+        "anytime": "No preference"
+      },
+      "consent": {
+        "label": "I consent to Huurbaken using my details to contact me about this enquiry."
+      }
+    },
+    "validation": {
+      "locale": "Choose Dutch or English.",
+      "address": "Enter a valid street address.",
+      "postcode": "Enter a valid postcode.",
+      "city": "Enter a town or city.",
+      "propertyType": "Choose a property type.",
+      "units": "Enter the number of homes or units.",
+      "unitsInvalid": "Enter a whole number.",
+      "unitsRange": "Enter a number between 1 and 100,000.",
+      "isRented": "Tell us whether the property is currently rented.",
+      "numberInvalid": "Enter a valid whole number.",
+      "sizeRange": "The size must be greater than 0 m².",
+      "rentRange": "Monthly rent cannot be below 0.",
+      "notes": "Notes must be 2,000 characters or fewer.",
+      "name": "Enter your name.",
+      "email": "Enter a valid email address.",
+      "phone": "Enter a valid phone number.",
+      "contactTime": "Choose a preferred time to call.",
+      "consent": "Please give consent before sending your enquiry.",
+      "utm": "This value is too long.",
+      "formStartedAt": "Refresh the form and try again."
+    },
+    "api": {
+      "invalid": "Check your details and try again.",
+      "spam": "We couldn’t process this enquiry. Check the form and try again.",
+      "rateLimit": "Several enquiries were recently sent from this network. Please try again later.",
+      "serverError": "We couldn’t send this just now. Your details are still in the form; please try again."
+    }
+  },
+  "thankYou": {
+    "title": "Thank you. We’ve received your enquiry.",
+    "description": "We’ll review your details and get in touch within one business day.",
+    "nextTitle": "What happens next?",
+    "stepOne": "We’ll call to understand your situation.",
+    "stepTwo": "If you’d like, we’ll talk through the options for your property.",
+    "stepThree": "You decide whether you want to take things further.",
+    "homeLink": "Back to the homepage"
+  },
+  "footer": {
+    "companyName": "Huurbaken GmbH",
+    "location": "Berlin, Germany",
+    "fictionalNotice": "Fictional company — test data only.",
+    "companyHeading": "Huurbaken",
+    "companyLinksLabel": "Company links",
+    "approachLink": "How it works",
+    "aboutLink": "About Huurbaken",
+    "faqLink": "Frequently asked questions",
+    "contactLink": "Contact",
+    "legalHeading": "Legal",
+    "legalLinksLabel": "Legal pages",
+    "legalNoticeLink": "Legal notice",
+    "privacyLink": "Privacy",
+    "termsLink": "Terms",
+    "copyright": "© Huurbaken GmbH — fictional test data"
+  },
+  "legalPages": {
+    "legalNotice": {
+      "title": "Legal notice",
+      "body": "Huurbaken GmbH (fictional), Musterstraße 18, 10115 Berlin, Germany. Represented by fictional management. Commercial register: fictional entry, no real HRB registration. VAT identification number: not assigned. Telephone: +49 30 5550 1840. Email: kontakt@example.invalid. All company and contact details are test data only."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "body": "This fictional test notice describes how Huurbaken GmbH would process information submitted through the enquiry form. The form stores your name, email address, phone number and preferred contact time, along with the property address, town, postcode, property type, number of units, rental status, approximate size, optional monthly rent and optional notes. We use these details to review your enquiry and contact you. Your consent for that contact is recorded with its timestamp. The enquiry also records the page where you began the form so the team understands its context. Technical security data includes a hashed IP identifier for abuse prevention; the raw IP address is not stored. This website uses no analytics, advertising pixels or campaign tracking. Your language choice is remembered with a functional preference cookie; temporary session storage may carry the start details you entered into the full form. Personal data is not sold to third parties. Email is used to route the enquiry internally and send you a receipt confirmation. This test project has no real data controller or privacy contact in place. No retention period has been configured in this example; before real use, the purpose, legal basis, retention periods, rights and contact details must be established and reviewed."
+    },
+    "terms": {
+      "title": "Terms",
+      "body": "This website and the service described are fictional and for testing purposes only. The example text is not an offer, valuation, sale contract or legal advice. Submitting the form is not acceptance of an offer and does not oblige anyone to sell or buy. Any real transaction would require separate agreement and the legally required notarial documentation. All company names, contact details, team members and process examples are invented. No real service is provided. These draft terms must be replaced and reviewed by a qualified professional before any real use."
+    }
+  },
+  "pages": {
+    "howItWorks": {
+      "title": "How selling to Huurbaken works",
+      "description": "From first enquiry to notarial transfer: see the steps, typical timing and what to expect.",
+      "eyebrow": "A clear process",
+      "intro": "You stay in control. We start by discussing your property and plans; we take another step only if you want to.",
+      "cta": "Talk about your property",
+      "step1": {
+        "timing": "Day 1 · enquiry",
+        "title": "Share the essentials",
+        "body": "Tell us where the property is, what type it is and how to reach you. You can also give an approximate size and rent. We use your details to handle your enquiry and contact you."
+      },
+      "step2": {
+        "timing": "Within one business day",
+        "title": "We get in touch",
+        "body": "A team member calls or emails at your preferred time. We ask about your plans, the tenancy and what matters to you. You do not need to prepare documents for this first conversation."
+      },
+      "step3": {
+        "timing": "Afterwards · at your pace",
+        "title": "We explore the options",
+        "body": "If you wish, we discuss what further information would help us assess the property and situation. We then share a proposal and explain its basis. A proposal does not commit you to anything."
+      },
+      "step4": {
+        "timing": "Only if you agree",
+        "title": "Notary, transfer and payment",
+        "body": "If you want to proceed, the terms and timing are discussed and documented through a notarial transfer in Germany. The notary explains the formal steps. The purchase price is paid as agreed. You decide whether and when to continue."
+      }
+    },
+    "about": {
+      "title": "A considered route for property owners",
+      "description": "Learn why fictional Berlin company Huurbaken was created and the values represented by its test project team.",
+      "eyebrow": "About Huurbaken",
+      "intro": "Huurbaken GmbH is a fictional Berlin company in a website test project. The concept is direct contact between property owners and a potential buyer.",
+      "cta": "Get in touch",
+      "storyTitle": "The idea behind Huurbaken",
+      "storyBody": "Selling a rented property can raise questions about tenants, timing and the condition of a building. Huurbaken is imagined as an approachable first contact where owners can talk through their situation. There are no real employees, purchases or customer relationships; all names and company details on this page are invented.",
+      "valuesTitle": "What the concept stands for",
+      "value1": {
+        "title": "Listen first",
+        "body": "The owner’s priorities and the existing tenancy are the starting point for a conversation."
+      },
+      "value2": {
+        "title": "Clarity",
+        "body": "We explain which information is relevant and what a possible next step involves."
+      },
+      "value3": {
+        "title": "Room to choose",
+        "body": "A conversation or proposal creates no obligation. The owner decides whether the process continues."
+      },
+      "teamTitle": "The fictional team",
+      "fictionalTeam": "The people below are invented examples and do not represent real employees.",
+      "person1": {
+        "name": "Mara de Vries",
+        "role": "Owner relations · fictional"
+      },
+      "person2": {
+        "name": "Jonas Richter",
+        "role": "Property review · fictional"
+      },
+      "person3": {
+        "name": "Sofia van Dijk",
+        "role": "Process coordination · fictional"
+      }
+    },
+    "faq": {
+      "title": "Frequently asked questions about selling",
+      "description": "Answers about rented homes, tenants, costs, offers and the transfer process.",
+      "eyebrow": "Frequently asked questions",
+      "intro": "Find answers to common questions owners have when considering the sale of a rented property.",
+      "cta": "Ask us a question",
+      "q1": {
+        "question": "Will Huurbaken consider a property with tenants?",
+        "answer": "Yes. We focus on homes and buildings that are already rented. We’ll first talk through how the property is used and what you’re looking for as its owner."
+      },
+      "q2": {
+        "question": "Would my tenants have to move out?",
+        "answer": "Our starting point is that tenants can stay. We discuss the current rental arrangement as part of the conversation and any next steps."
+      },
+      "q3": {
+        "question": "Do I need to renovate or empty the property first?",
+        "answer": "No. You can tell us about the property as it is today. Renovation or vacant possession isn’t a condition for an initial discussion."
+      },
+      "q4": {
+        "question": "Is there a charge for talking or receiving an offer?",
+        "answer": "No. An initial conversation and any offer are free and carry no obligation. Any independent advice or other services you choose are separate."
+      },
+      "q5": {
+        "question": "How do you work out an offer?",
+        "answer": "We consider the property, its condition and the rental situation, among other things. After an initial conversation, we can explain what information would help us prepare a considered offer."
+      },
+      "q6": {
+        "question": "When will I hear back?",
+        "answer": "We aim to contact you within one business day. If we miss you, we’ll try again later."
+      },
+      "q7": {
+        "question": "Am I expected to accept the offer?",
+        "answer": "No. You can review it in your own time and decide whether you want to continue. Nothing is agreed unless you choose to move forward."
+      },
+      "q8": {
+        "question": "What happens with the notary and payment?",
+        "answer": "If you decide to proceed, the transfer and payment arrangements are set out with the notary. We’ll explain the steps before anything is finalised."
+      }
+    },
+    "impressum": {
+      "title": "Imprint (Impressum)",
+      "description": "German-style legal notice with fictional test data for Huurbaken GmbH in Berlin.",
+      "eyebrow": "Legal notice",
+      "intro": "This Impressum is an example for a fictional company. The details below are test data only and must not be used as real company information.",
+      "cta": "Contact page",
+      "storyTitle": "Service provider under § 5 DDG",
+      "storyBody": "Huurbaken GmbH (fictional)\nMusterstraße 18\n10115 Berlin\nGermany\n\nRepresented by: fictional management\nCommercial register: fictional entry, no real HRB registration\nVAT identification number: not assigned — fictional test data\n\nTelephone: +49 30 5550 1840\nEmail: kontakt@example.invalid",
+      "valuesTitle": "Responsible for content",
+      "value1": {
+        "title": "Editorial responsibility",
+        "body": "Fictional management of Huurbaken GmbH, Musterstraße 18, 10115 Berlin, Germany."
+      },
+      "value2": {
+        "title": "Consumer disputes",
+        "body": "This is a test website with no real service or contracts. No participation in dispute resolution is offered."
+      },
+      "value3": {
+        "title": "Liability",
+        "body": "This information is provided only for a fictional test project and is not legal advice."
+      },
+      "teamTitle": "Test data",
+      "fictionalTeam": "All names, addresses, registration details and contact information on this page are fictional."
+    }
+  },
+  "systemPages": {
+    "notFound": {
+      "title": "This page could not be found",
+      "description": "The link may be out of date or the address may be incorrect. You can return to the homepage or contact us.",
+      "home": "Go to homepage",
+      "contact": "Contact"
+    },
+    "error": {
+      "title": "Something went wrong",
+      "description": "This page could not be loaded properly. Please try again.",
+      "retry": "Try again"
+    },
+    "loading": { "label": "Loading page" }
   }
 }

@@ -1,6 +1,482 @@
 {
-  "home": {
-    "title": "Verkoop uw verhuurde woning, met rust en zekerheid.",
-    "description": "Huurbaken koopt verhuurde woningen en gebouwen rechtstreeks van hun eigenaar."
+  "metadata": {
+    "brandName": "Huurbaken",
+    "title": "Huurbaken | Uw verhuurde woning verkopen",
+    "description": "Een verhuurde woning of een gebouw verkopen? Huurbaken denkt met u mee en koopt rechtstreeks van eigenaren."
+  },
+  "accessibility": {
+    "skipToContent": "Ga naar de inhoud",
+    "homeLink": "Huurbaken, naar de homepage",
+    "brandLogo": "Huurbaken-logo"
+  },
+  "header": {
+    "cta": "Vraag een bod aan",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "menuHeading": "Navigatiemenu"
+  },
+  "navigation": {
+    "label": "Hoofdnavigatie",
+    "home": "Home",
+    "approach": "Onze aanpak",
+    "about": "Over ons",
+    "faq": "Veelgestelde vragen",
+    "contact": "Contact"
+  },
+  "languageSwitcher": {
+    "label": "Taalkeuze",
+    "nl": "Nederlands",
+    "en": "Engels",
+    "nlShort": "NL",
+    "enShort": "EN"
+  },
+  "homePage": {
+    "eyebrow": "Voor eigenaren van verhuurd vastgoed",
+    "heroTitle": "Uw verhuurde woning verkopen, op een manier die bij u past.",
+    "heroDescription": "U praat rechtstreeks met Huurbaken over uw woning of gebouw. We nemen de tijd om naar uw situatie te luisteren, met aandacht voor u én uw huurders.",
+    "heroCta": "Bekijk de eerste stap",
+    "quickForm": {
+      "title": "Begin met een paar gegevens",
+      "description": "Vul het adres van het pand en uw telefoonnummer in. Op de volgende pagina kunt u uw situatie rustig toelichten.",
+      "addressLabel": "Adres van de woning",
+      "phoneLabel": "Uw telefoonnummer",
+      "submit": "Verder"
+    },
+    "images": {
+      "homeAlt": "Blauwe twee verdiepingen tellende woning met donkere luiken en een kleine tuin.",
+      "homeCredit": "Foto: Idean Azad / Unsplash",
+      "apartmentsAlt": "Gevel van een woongebouw in Berlijn met betonnen balkons en meerdere ramen.",
+      "apartmentsCredit": "Foto: Marcus Lenk / Unsplash",
+      "tenantsAlt": "Licht modern woongebouw met balkons en natuurstenen geveldetails.",
+      "tenantsCredit": "Foto: Spl Interiors / Unsplash"
+    },
+    "trustFacts": {
+      "sectionLabel": "In één oogopslag",
+      "response": {
+        "title": "Reactie binnen 1 werkdag",
+        "description": "We laten snel van ons horen."
+      },
+      "noFees": {
+        "title": "Geen kosten",
+        "description": "Een eerste gesprek en bod kosten u niets."
+      },
+      "fairPrice": {
+        "title": "Een eerlijke prijs",
+        "description": "Afgestemd op het pand en de verhuursituatie."
+      },
+      "discreet": {
+        "title": "Discreet contact",
+        "description": "We gaan zorgvuldig om met uw gegevens."
+      }
+    },
+    "steps": {
+      "eyebrow": "Zo werkt het",
+      "title": "In vier overzichtelijke stappen",
+      "description": "U bepaalt het tempo. U zit nergens aan vast zolang u geen afspraken maakt.",
+      "sectionLabel": "Het verkooptraject",
+      "details": {
+        "title": "U laat uw gegevens achter",
+        "description": "Vertel ons om welk pand het gaat en hoe we u kunnen bereiken."
+      },
+      "call": {
+        "title": "We bellen u",
+        "description": "We luisteren naar uw plannen en vragen wat u belangrijk vindt."
+      },
+      "offer": {
+        "title": "U krijgt een vrijblijvend bod",
+        "description": "U bekijkt het voorstel op uw gemak en beslist zelf of u verder wilt."
+      },
+      "notary": {
+        "title": "Notaris en betaling",
+        "description": "Gaat u akkoord, dan begeleiden we de afspraken met de notaris en de betaling."
+      }
+    },
+    "propertyTypes": {
+      "eyebrow": "Wat u kunt verkopen",
+      "title": "Van één woning tot een portefeuille",
+      "description": "We kijken naar het geheel: het vastgoed, de huurders en uw plannen als eigenaar.",
+      "singleFamily": {
+        "title": "Eengezinswoningen",
+        "description": "Een huis dat u verhuurd heeft."
+      },
+      "apartmentBuilding": {
+        "title": "Appartementen en gebouwen",
+        "description": "Een pand met meerdere woningen."
+      },
+      "mixedUse": {
+        "title": "Wonen en winkels",
+        "description": "Gebouwen met woon- en bedrijfsruimte."
+      },
+      "portfolio": {
+        "title": "Portefeuilles",
+        "description": "Meerdere woningen met zittende huurders."
+      }
+    },
+    "benefits": {
+      "eyebrow": "Met oog voor huurders",
+      "title": "Verkopen zonder eerst alles om te gooien",
+      "description": "Een verhuurde woning hoeft niet leeg of opgeknapt te zijn om het gesprek te beginnen.",
+      "noRenovation": "Geen verbouwing nodig voordat u contact opneemt.",
+      "noBroker": "U praat rechtstreeks met de koper, zonder makelaar ertussen.",
+      "tenantsStay": "Huurders kunnen in de woning blijven wonen; hun situatie nemen we mee in het gesprek."
+    },
+    "testimonials": {
+      "eyebrow": "Voorbeelden",
+      "title": "Zo kan een verkoopgesprek voelen",
+      "fictionalNotice": "Fictieve voorbeelden — dit zijn geen echte klantbeoordelingen.",
+      "first": {
+        "quote": "Ik wilde eerst gewoon weten wat mijn mogelijkheden waren. Het hielp dat ik rustig vragen kon stellen voordat ik ergens over hoefde te beslissen.",
+        "attribution": "Fictief voorbeeld · particuliere verhuurder"
+      },
+      "second": {
+        "quote": "Mijn huurders wonen er al jaren. Ik zocht een koper die de bestaande situatie begreep en daar open over wilde praten.",
+        "attribution": "Fictief voorbeeld · eigenaar van een woongebouw"
+      }
+    },
+    "faq": {
+      "eyebrow": "Veelgestelde vragen",
+      "title": "Goed om vooraf te weten",
+      "q1": {
+        "question": "Koopt Huurbaken ook woningen die verhuurd zijn?",
+        "answer": "Ja. We richten ons op woningen en gebouwen met huurders. We bespreken eerst hoe het pand wordt gebruikt en wat u als eigenaar voor ogen heeft."
+      },
+      "q2": {
+        "question": "Moeten mijn huurders vertrekken?",
+        "answer": "Ons uitgangspunt is dat huurders kunnen blijven wonen. We nemen de bestaande huursituatie mee in het gesprek en de verdere afspraken."
+      },
+      "q3": {
+        "question": "Moet ik eerst verbouwen of het pand leeg opleveren?",
+        "answer": "Nee. U kunt het pand bespreken zoals het nu is; een verbouwing of leegstand is geen voorwaarde voor een eerste gesprek."
+      },
+      "q4": {
+        "question": "Kost een gesprek of bod mij iets?",
+        "answer": "Nee. Een eerste gesprek en een eventueel bod zijn kosteloos en vrijblijvend. Eventuele eigen adviseurs of andere diensten bespreekt u apart."
+      },
+      "q5": {
+        "question": "Hoe bepalen jullie het bod?",
+        "answer": "We kijken onder meer naar het vastgoed, de staat ervan en de verhuursituatie. Na een eerste gesprek kunnen we aangeven welke informatie nodig is voor een passend voorstel."
+      },
+      "q6": {
+        "question": "Wanneer hoor ik iets na mijn aanvraag?",
+        "answer": "We streven ernaar binnen één werkdag contact op te nemen. Als we u niet direct bereiken, proberen we het later nog eens."
+      },
+      "q7": {
+        "question": "Ben ik verplicht het bod te accepteren?",
+        "answer": "Nee. U kunt het voorstel rustig bekijken en zelf beslissen of u verder wilt. Een akkoord volgt pas als u daar bewust voor kiest."
+      },
+      "q8": {
+        "question": "Hoe verlopen de overdracht en betaling?",
+        "answer": "Als u met het voorstel verder wilt, worden de afspraken over de overdracht en betaling met de notaris vastgelegd. U krijgt vooraf uitleg over de vervolgstappen."
+      }
+    },
+    "finalCta": {
+      "title": "Even verkennen wat mogelijk is?",
+      "description": "Deel een paar gegevens. We nemen contact op voor een rustig, vrijblijvend gesprek.",
+      "button": "Vraag een bod aan"
+    }
+  },
+  "contactPage": {
+    "title": "Vertel ons over uw verhuurde pand | Huurbaken",
+    "description": "Deel uw gegevens met Huurbaken voor een vrijblijvend eerste gesprek.",
+    "formHeading": "Vertel ons iets meer over uw pand",
+    "detailsHeading": "Contactgegevens",
+    "addressLabel": "Bezoekadres",
+    "companyName": "Huurbaken GmbH (fictieve testgegevens)",
+    "addressLine": "Musterstraße 18",
+    "cityLine": "10115 Berlijn, Duitsland",
+    "phoneLabel": "Telefoon",
+    "phoneValue": "+49 30 5550 1840",
+    "hoursLabel": "Openingstijden",
+    "hoursValue": "Maandag–vrijdag, 09.00–17.00 uur (CET)",
+    "fictionalDetails": "Bedrijfsnaam, adres, telefoonnummer en openingstijden zijn uitsluitend fictieve testgegevens."
+  },
+  "leadForm": {
+    "intro": "Met een paar gegevens kunnen we ons eerste gesprek goed voorbereiden.",
+    "honeypotLabel": "Website",
+    "progressLabel": "Voortgang van het aanvraagformulier",
+    "progress": "Stap {current} van {total}",
+    "steps": {
+      "property": "Pand",
+      "details": "Kenmerken",
+      "contact": "Uw gegevens"
+    },
+    "buttons": {
+      "back": "Vorige stap",
+      "next": "Volgende stap",
+      "submit": "Aanvraag versturen",
+      "submitting": "Versturen…"
+    },
+    "fields": {
+      "address": {
+        "label": "Straat en huisnummer",
+        "hint": "Vul het adres in van het pand dat u wilt bespreken."
+      },
+      "postcode": {
+        "label": "Postcode"
+      },
+      "city": {
+        "label": "Plaats"
+      },
+      "propertyType": {
+        "label": "Type pand",
+        "placeholder": "Kies een type",
+        "singleFamily": "Eengezinswoning",
+        "apartmentBuilding": "Appartementen of woongebouw",
+        "mixedUse": "Wonen en bedrijfsruimte",
+        "portfolio": "Portefeuille met meerdere panden"
+      },
+      "units": {
+        "label": "Aantal woningen of units",
+        "hint": "Vul bij één woning 1 in."
+      },
+      "isRented": {
+        "label": "Is het pand op dit moment verhuurd?",
+        "placeholder": "Kies een antwoord",
+        "yes": "Ja",
+        "no": "Nee"
+      },
+      "sizeM2": {
+        "label": "Oppervlakte bij benadering (m²)",
+        "hint": "Een schatting is voldoende."
+      },
+      "monthlyRent": {
+        "label": "Totale maandelijkse huur (€)",
+        "hint": "Optioneel. Vul alleen de kale maandhuur in als u die bij de hand heeft."
+      },
+      "notes": {
+        "label": "Aanvullende opmerkingen",
+        "hint": "Optioneel. Deel alleen informatie die nodig is voor een eerste gesprek."
+      },
+      "name": {
+        "label": "Uw naam"
+      },
+      "email": {
+        "label": "E-mailadres"
+      },
+      "phone": {
+        "label": "Telefoonnummer"
+      },
+      "contactTime": {
+        "label": "Wanneer kunnen we u het beste bellen?",
+        "placeholder": "Kies een moment",
+        "morning": "Ochtend",
+        "afternoon": "Middag",
+        "evening": "Avond",
+        "anytime": "Geen voorkeur"
+      },
+      "consent": {
+        "label": "Ik geef Huurbaken toestemming om mijn gegevens te gebruiken om contact met mij op te nemen over deze aanvraag."
+      }
+    },
+    "validation": {
+      "locale": "Kies Nederlands of Engels.",
+      "address": "Vul een geldig adres in.",
+      "postcode": "Vul een geldige postcode in.",
+      "city": "Vul een geldige plaats in.",
+      "propertyType": "Kies het type pand.",
+      "units": "Vul het aantal woningen of units in.",
+      "unitsInvalid": "Vul het aantal in als een heel getal.",
+      "unitsRange": "Het aantal moet tussen 1 en 100.000 liggen.",
+      "isRented": "Geef aan of het pand verhuurd is.",
+      "numberInvalid": "Vul een geldig heel getal in.",
+      "sizeRange": "De oppervlakte moet groter zijn dan 0 m².",
+      "rentRange": "De maandhuur mag niet lager zijn dan 0.",
+      "notes": "Uw opmerkingen mogen maximaal 2.000 tekens bevatten.",
+      "name": "Vul uw naam in.",
+      "email": "Vul een geldig e-mailadres in.",
+      "phone": "Vul een geldig telefoonnummer in.",
+      "contactTime": "Kies een belmoment.",
+      "consent": "Geef toestemming voordat u uw aanvraag verstuurt.",
+      "utm": "Deze waarde is te lang.",
+      "formStartedAt": "Vernieuw het formulier en probeer het opnieuw."
+    },
+    "api": {
+      "invalid": "Controleer uw gegevens en probeer het opnieuw.",
+      "spam": "Uw aanvraag kon niet worden verwerkt. Controleer het formulier en probeer het opnieuw.",
+      "rateLimit": "Er zijn vanaf dit netwerk onlangs meerdere aanvragen verstuurd. Probeer het later opnieuw.",
+      "serverError": "Versturen is nu niet gelukt. Uw gegevens staan nog in het formulier; probeer het opnieuw."
+    }
+  },
+  "thankYou": {
+    "title": "Dank u, uw aanvraag is ontvangen",
+    "description": "We bekijken uw gegevens en nemen binnen één werkdag contact met u op.",
+    "nextTitle": "Wat gebeurt er nu?",
+    "stepOne": "We nemen telefonisch contact op om uw situatie te bespreken.",
+    "stepTwo": "Als u dat wilt, bekijken we samen de mogelijkheden voor uw pand.",
+    "stepThree": "U beslist zelf of u daarna verder wilt.",
+    "homeLink": "Terug naar de homepage"
+  },
+  "footer": {
+    "companyName": "Huurbaken GmbH",
+    "location": "Berlijn, Duitsland",
+    "fictionalNotice": "Fictief bedrijf — uitsluitend testgegevens.",
+    "companyHeading": "Huurbaken",
+    "companyLinksLabel": "Bedrijfslinks",
+    "approachLink": "Onze aanpak",
+    "aboutLink": "Over Huurbaken",
+    "faqLink": "Veelgestelde vragen",
+    "contactLink": "Contact",
+    "legalHeading": "Juridisch",
+    "legalLinksLabel": "Juridische pagina’s",
+    "legalNoticeLink": "Colofon",
+    "privacyLink": "Privacy",
+    "termsLink": "Voorwaarden",
+    "copyright": "© Huurbaken GmbH — fictieve testgegevens"
+  },
+  "legalPages": {
+    "legalNotice": {
+      "title": "Colofon",
+      "body": "Huurbaken GmbH (fictief), Musterstraße 18, 10115 Berlijn, Duitsland. Vertegenwoordigd door fictief bestuur. Handelsregister: fictieve registratie, geen echte HRB-inschrijving. Btw-identificatienummer: niet toegekend. Telefoon: +49 30 5550 1840. E-mail: kontakt@example.invalid. Alle bedrijfs- en contactgegevens zijn uitsluitend testgegevens."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "body": "Deze fictieve testverklaring beschrijft hoe Huurbaken GmbH gegevens uit het aanvraagformulier zou verwerken. Het formulier slaat uw naam, e-mailadres, telefoonnummer en voorkeur voor contacttijd op, plus het adres, de plaats, postcode, het type pand, aantal units, verhuurstatus, geschatte oppervlakte, optionele maandhuur en optionele opmerkingen. We gebruiken deze gegevens om uw aanvraag te beoordelen en contact op te nemen. Toestemming voor dat contact wordt samen met het tijdstip vastgelegd. De aanvraag bevat ook de pagina waarop u het formulier begon, zodat het team weet in welke context uw aanvraag is gestart. Technische beveiligingsgegevens omvatten een gehashte IP-identificatie voor misbruikpreventie; het ruwe IP-adres wordt niet opgeslagen. Deze website gebruikt geen analytics, advertentiepixels of campagne-tracking. De taalkeuze wordt bewaard met een functionele voorkeurcookie; een tijdelijke sessieopslag kan de door u ingevulde startgegevens meenemen naar het volledige formulier. Gegevens worden niet aan derden verkocht. E-mail wordt gebruikt om de aanvraag intern door te geven en u een ontvangstbevestiging te sturen. In dit testproject is geen echte verwerkingsverantwoordelijke of privacycontactpersoon ingesteld. Er is geen bewaartermijn geconfigureerd in deze voorbeeldtekst; vóór echt gebruik moeten doel, rechtsgrond, bewaartermijnen, rechten en contactgegevens juridisch worden vastgesteld."
+    },
+    "terms": {
+      "title": "Voorwaarden",
+      "body": "Deze website en de beschreven dienst zijn fictief en uitsluitend bedoeld voor testdoeleinden. De voorbeeldteksten vormen geen aanbod, taxatie, koopovereenkomst of juridisch advies. Een aanvraag via het formulier is geen aanvaarding van een bod en schept geen verplichting om te verkopen of te kopen. Een eventuele transactie zou pas tot stand komen na afzonderlijke afspraken en de vereiste notariële vastlegging. Alle bedrijfsnamen, contactgegevens, teamleden en procesvoorbeelden zijn verzonnen. Er wordt geen echte dienstverlening aangeboden. Deze conceptvoorwaarden moeten vóór enig werkelijk gebruik worden vervangen en juridisch worden beoordeeld."
+    }
+  },
+  "pages": {
+    "howItWorks": {
+      "title": "Zo werkt verkopen aan Huurbaken",
+      "description": "Van eerste aanvraag tot notariële overdracht: bekijk de stappen, het tempo en wat u kunt verwachten.",
+      "eyebrow": "Een helder traject",
+      "intro": "U houdt zelf de regie. We bespreken uw pand en plannen eerst; pas als u verder wilt, zetten we samen een volgende stap.",
+      "cta": "Bespreek uw pand",
+      "step1": {
+        "timing": "Dag 1 · aanvraag",
+        "title": "U deelt de basisgegevens",
+        "body": "Vertel ons waar het pand staat, om welk type vastgoed het gaat en hoe we u kunnen bereiken. U kunt ook een indicatie van de oppervlakte en huur delen. We gebruiken uw gegevens om deze aanvraag te behandelen en contact met u op te nemen."
+      },
+      "step2": {
+        "timing": "Binnen 1 werkdag",
+        "title": "We nemen contact op",
+        "body": "Een medewerker belt of mailt op het moment dat u heeft aangegeven. We vragen naar uw plannen, de verhuursituatie en wat voor u belangrijk is. U hoeft voor dat eerste gesprek geen documenten klaar te leggen."
+      },
+      "step3": {
+        "timing": "Daarna · in overleg",
+        "title": "We onderzoeken de mogelijkheden",
+        "body": "Als u dat wilt, bespreken we welke aanvullende informatie nodig is om het pand en de situatie goed te beoordelen. Daarna ontvangt u een voorstel met uitleg over de uitgangspunten. Een voorstel verplicht u tot niets."
+      },
+      "step4": {
+        "timing": "Alleen als u akkoord bent",
+        "title": "Notaris, overdracht en betaling",
+        "body": "Wilt u verder, dan worden voorwaarden en planning besproken en in Duitsland via een notariële overdracht vastgelegd. De notaris licht de formele stappen toe. De koopprijs wordt volgens de gemaakte afspraken betaald. U bepaalt zelf of en wanneer u doorgaat."
+      }
+    },
+    "about": {
+      "title": "Een rustige route voor eigenaren",
+      "description": "Lees waarom het fictieve Huurbaken is opgezet en welke waarden het team in dit testproject vertegenwoordigt.",
+      "eyebrow": "Over Huurbaken",
+      "intro": "Huurbaken GmbH is een fictief Berlijns bedrijf in een website-testproject. Het concept is rechtstreeks contact tussen vastgoedeigenaren en een mogelijke koper.",
+      "cta": "Neem contact op",
+      "storyTitle": "Het idee achter Huurbaken",
+      "storyBody": "Een verhuurd pand verkopen kan vragen oproepen over huurders, timing en de staat van het gebouw. Huurbaken is bedacht als een laagdrempelig aanspreekpunt waar eigenaren eerst hun situatie kunnen bespreken. Er zijn geen echte medewerkers, aankopen of klantrelaties; namen en bedrijfsgegevens op deze pagina zijn verzonnen.",
+      "valuesTitle": "Waar het concept voor staat",
+      "value1": {
+        "title": "Eerst luisteren",
+        "body": "De wensen van de eigenaar en de bestaande verhuursituatie zijn het vertrekpunt van een gesprek."
+      },
+      "value2": {
+        "title": "Duidelijkheid",
+        "body": "We leggen uit welke informatie relevant is en wat een eventuele volgende stap inhoudt."
+      },
+      "value3": {
+        "title": "Ruimte om te kiezen",
+        "body": "Een gesprek of voorstel schept geen verplichting. De eigenaar beslist zelf of het proces doorgaat."
+      },
+      "teamTitle": "Het fictieve team",
+      "fictionalTeam": "De onderstaande personen zijn verzonnen voorbeelden en vertegenwoordigen geen echte medewerkers.",
+      "person1": {
+        "name": "Mara de Vries",
+        "role": "Eigenaarcontact · fictief"
+      },
+      "person2": {
+        "name": "Jonas Richter",
+        "role": "Vastgoedbeoordeling · fictief"
+      },
+      "person3": {
+        "name": "Sofia van Dijk",
+        "role": "Procesbegeleiding · fictief"
+      }
+    },
+    "faq": {
+      "title": "Veelgestelde vragen over verkopen",
+      "description": "Antwoorden op vragen over verhuurde woningen, huurders, kosten, biedingen en de overdracht.",
+      "eyebrow": "Veelgestelde vragen",
+      "intro": "Hier vindt u antwoorden op de vragen die vaak spelen wanneer een eigenaar een verhuurd pand wil verkopen.",
+      "cta": "Stel uw vraag",
+      "q1": {
+        "question": "Koopt Huurbaken ook woningen die verhuurd zijn?",
+        "answer": "Ja. We richten ons op woningen en gebouwen met huurders. We bespreken eerst hoe het pand wordt gebruikt en wat u als eigenaar voor ogen heeft."
+      },
+      "q2": {
+        "question": "Moeten mijn huurders vertrekken?",
+        "answer": "Ons uitgangspunt is dat huurders kunnen blijven wonen. We nemen de bestaande huursituatie mee in het gesprek en de verdere afspraken."
+      },
+      "q3": {
+        "question": "Moet ik eerst verbouwen of het pand leeg opleveren?",
+        "answer": "Nee. U kunt het pand bespreken zoals het nu is; een verbouwing of leegstand is geen voorwaarde voor een eerste gesprek."
+      },
+      "q4": {
+        "question": "Kost een gesprek of bod mij iets?",
+        "answer": "Nee. Een eerste gesprek en een eventueel bod zijn kosteloos en vrijblijvend. Eventuele eigen adviseurs of andere diensten bespreekt u apart."
+      },
+      "q5": {
+        "question": "Hoe bepalen jullie het bod?",
+        "answer": "We kijken onder meer naar het vastgoed, de staat ervan en de verhuursituatie. Na een eerste gesprek kunnen we aangeven welke informatie nodig is voor een passend voorstel."
+      },
+      "q6": {
+        "question": "Wanneer hoor ik iets na mijn aanvraag?",
+        "answer": "We streven ernaar binnen één werkdag contact op te nemen. Als we u niet direct bereiken, proberen we het later nog eens."
+      },
+      "q7": {
+        "question": "Ben ik verplicht het bod te accepteren?",
+        "answer": "Nee. U kunt het voorstel rustig bekijken en zelf beslissen of u verder wilt. Een akkoord volgt pas als u daar bewust voor kiest."
+      },
+      "q8": {
+        "question": "Hoe verlopen de overdracht en betaling?",
+        "answer": "Als u met het voorstel verder wilt, worden de afspraken over de overdracht en betaling met de notaris vastgelegd. U krijgt vooraf uitleg over de vervolgstappen."
+      }
+    },
+    "impressum": {
+      "title": "Impressum",
+      "description": "Duitse wettelijke kennisgeving met uitsluitend fictieve testgegevens voor Huurbaken GmbH in Berlijn.",
+      "eyebrow": "Wettelijke kennisgeving",
+      "intro": "Dit impressum is een voorbeeld voor een fictieve onderneming. De gegevens hieronder zijn uitsluitend testdata en mogen niet als echte bedrijfsinformatie worden gebruikt.",
+      "cta": "Contactpagina",
+      "storyTitle": "Aanbieder volgens § 5 DDG",
+      "storyBody": "Huurbaken GmbH (fictief)\nMusterstraße 18\n10115 Berlijn\nDuitsland\n\nVertegenwoordigd door: fictief bestuur\nHandelsregister: fictieve registratie, geen echte HRB-inschrijving\nBtw-identificatienummer: niet toegekend — fictieve testgegevens\n\nTelefoon: +49 30 5550 1840\nE-mail: kontakt@example.invalid",
+      "valuesTitle": "Verantwoordelijk voor de inhoud",
+      "value1": {
+        "title": "Inhoudelijk verantwoordelijk",
+        "body": "Fictief bestuur van Huurbaken GmbH, Musterstraße 18, 10115 Berlijn, Duitsland."
+      },
+      "value2": {
+        "title": "Consumentengeschillen",
+        "body": "Dit is een testwebsite zonder echte dienstverlening of contracten. Er wordt geen deelname aan geschillenbeslechting aangeboden."
+      },
+      "value3": {
+        "title": "Aansprakelijkheid",
+        "body": "Deze informatie is uitsluitend opgesteld voor een fictief testproject en vormt geen juridisch advies."
+      },
+      "teamTitle": "Testgegevens",
+      "fictionalTeam": "Alle namen, adressen, registratienummers en contactgegevens op deze pagina zijn fictief."
+    }
+  },
+  "systemPages": {
+    "notFound": {
+      "title": "Deze pagina is er niet",
+      "description": "De link is mogelijk verouderd of het adres is verkeerd gespeld. U kunt terug naar de startpagina of contact met ons opnemen.",
+      "home": "Naar de startpagina",
+      "contact": "Contact"
+    },
+    "error": {
+      "title": "Er ging iets mis",
+      "description": "Deze pagina kon niet goed worden geladen. Probeer het opnieuw.",
+      "retry": "Opnieuw proberen"
+    },
+    "loading": { "label": "Pagina wordt geladen" }
   }
 }
