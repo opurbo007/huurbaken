@@ -59,3 +59,4 @@ Desktop.ini
 # Certificates and private keys
 *.pem
 *.key
+.neon
