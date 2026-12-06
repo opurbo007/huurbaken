@@ -11,7 +11,7 @@
   --color-petrol-light: #37636c;
   --color-petrol-pale: #dce8e8;
   --color-amber: #f2a93b;
-  --color-amber-text: #a65b00;
+  --color-amber-text: #935000;
   --color-amber-pale: #fbe8c6;
   --color-cream: #f7f3ec;
   --color-cream-dark: #e9e1d5;
@@ -54,6 +54,69 @@ h6 {
 }
 
 :focus-visible {
-  outline: 3px solid #a65b00;
-  outline-offset: 3px;
+  outline: 3px solid #14202b;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px #f7f3ec;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 100;
+  top: 0.5rem;
+  left: 0.5rem;
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  transform: translateY(-150%);
+  border-radius: 0.5rem;
+  background: #0b3c49;
+  color: #f7f3ec;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.mobile-menu {
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(88vw, 24rem);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  border: 0;
+  background: transparent;
+  color: inherit;
+}
+
+.mobile-menu[open] {
+  animation: mobile-menu-enter 180ms ease-out both;
+}
+
+.mobile-menu::backdrop {
+  background: rgb(20 32 43 / 55%);
+}
+
+@keyframes mobile-menu-enter {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
