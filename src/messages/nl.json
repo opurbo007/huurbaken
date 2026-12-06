@@ -195,6 +195,14 @@
     "honeypotLabel": "Website",
     "progressLabel": "Voortgang van het aanvraagformulier",
     "progress": "Stap {current} van {total}",
+    "addressSuggestions": {
+      "label": "Adresuggesties",
+      "loading": "Adressen zoeken…",
+      "unavailable": "Adresuggesties zijn tijdelijk niet beschikbaar. U kunt het adres zelf invullen.",
+      "attributionPrefix": "Suggesties via",
+      "photonLink": "Photon",
+      "attributionLink": "© OpenStreetMap-bijdragers"
+    },
     "steps": {
       "property": "Pand",
       "details": "Kenmerken",
@@ -330,7 +338,7 @@
     },
     "privacy": {
       "title": "Privacy",
-      "body": "Deze fictieve testverklaring beschrijft hoe Huurbaken GmbH gegevens uit het aanvraagformulier zou verwerken. Het formulier slaat uw naam, e-mailadres, telefoonnummer en voorkeur voor contacttijd op, plus het adres, de plaats, postcode, het type pand, aantal units, verhuurstatus, geschatte oppervlakte, optionele maandhuur en optionele opmerkingen. We gebruiken deze gegevens om uw aanvraag te beoordelen en contact op te nemen. Toestemming voor dat contact wordt samen met het tijdstip vastgelegd. De aanvraag bevat ook de pagina waarop u het formulier begon, zodat het team weet in welke context uw aanvraag is gestart. Technische beveiligingsgegevens omvatten een gehashte IP-identificatie voor misbruikpreventie; het ruwe IP-adres wordt niet opgeslagen. Deze website gebruikt geen analytics, advertentiepixels of campagne-tracking. De taalkeuze wordt bewaard met een functionele voorkeurcookie; een tijdelijke sessieopslag kan de door u ingevulde startgegevens meenemen naar het volledige formulier. Gegevens worden niet aan derden verkocht. E-mail wordt gebruikt om de aanvraag intern door te geven en u een ontvangstbevestiging te sturen. In dit testproject is geen echte verwerkingsverantwoordelijke of privacycontactpersoon ingesteld. Er is geen bewaartermijn geconfigureerd in deze voorbeeldtekst; vóór echt gebruik moeten doel, rechtsgrond, bewaartermijnen, rechten en contactgegevens juridisch worden vastgesteld."
+      "body": "Deze fictieve testverklaring beschrijft hoe Huurbaken GmbH gegevens uit het aanvraagformulier zou verwerken. Het formulier slaat uw naam, e-mailadres, telefoonnummer en voorkeur voor contacttijd op, plus het adres, de plaats, postcode, het type pand, aantal units, verhuurstatus, geschatte oppervlakte, optionele maandhuur en optionele opmerkingen. We gebruiken deze gegevens om uw aanvraag te beoordelen en contact op te nemen. Toestemming voor dat contact wordt samen met het tijdstip vastgelegd. De aanvraag bevat ook de pagina waarop u het formulier begon, zodat het team weet in welke context uw aanvraag is gestart. Technische beveiligingsgegevens omvatten een gehashte IP-identificatie voor misbruikpreventie; het ruwe IP-adres wordt niet opgeslagen. Deze website gebruikt geen analytics, advertentiepixels of campagne-tracking. De taalkeuze wordt bewaard met een functionele voorkeurcookie; een tijdelijke sessieopslag kan de door u ingevulde startgegevens meenemen naar het volledige formulier. Als u adresuggesties gebruikt, wordt de gedeeltelijk ingevoerde tekst naar Photon gestuurd, een externe zoekdienst met OpenStreetMap-gegevens, om passende locaties te vinden. Gegevens worden niet aan derden verkocht. E-mail wordt gebruikt om de aanvraag intern door te geven en u een ontvangstbevestiging te sturen. In dit testproject is geen echte verwerkingsverantwoordelijke of privacycontactpersoon ingesteld. Er is geen bewaartermijn geconfigureerd in deze voorbeeldtekst; vóór echt gebruik moeten doel, rechtsgrond, bewaartermijnen, rechten en contactgegevens juridisch worden vastgesteld."
     },
     "terms": {
       "title": "Voorwaarden",
@@ -477,6 +485,8 @@
       "description": "Deze pagina kon niet goed worden geladen. Probeer het opnieuw.",
       "retry": "Opnieuw proberen"
     },
-    "loading": { "label": "Pagina wordt geladen" }
+    "loading": {
+      "label": "Pagina wordt geladen"
+    }
   }
 }

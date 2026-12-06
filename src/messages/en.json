@@ -195,6 +195,14 @@
     "honeypotLabel": "Website",
     "progressLabel": "Lead form progress",
     "progress": "Step {current} of {total}",
+    "addressSuggestions": {
+      "label": "Address suggestions",
+      "loading": "Looking for matching addresses…",
+      "unavailable": "Address suggestions are temporarily unavailable. You can keep typing the address.",
+      "attributionPrefix": "Suggestions by",
+      "photonLink": "Photon",
+      "attributionLink": "© OpenStreetMap contributors"
+    },
     "steps": {
       "property": "Property",
       "details": "Details",
@@ -330,7 +338,7 @@
     },
     "privacy": {
       "title": "Privacy",
-      "body": "This fictional test notice describes how Huurbaken GmbH would process information submitted through the enquiry form. The form stores your name, email address, phone number and preferred contact time, along with the property address, town, postcode, property type, number of units, rental status, approximate size, optional monthly rent and optional notes. We use these details to review your enquiry and contact you. Your consent for that contact is recorded with its timestamp. The enquiry also records the page where you began the form so the team understands its context. Technical security data includes a hashed IP identifier for abuse prevention; the raw IP address is not stored. This website uses no analytics, advertising pixels or campaign tracking. Your language choice is remembered with a functional preference cookie; temporary session storage may carry the start details you entered into the full form. Personal data is not sold to third parties. Email is used to route the enquiry internally and send you a receipt confirmation. This test project has no real data controller or privacy contact in place. No retention period has been configured in this example; before real use, the purpose, legal basis, retention periods, rights and contact details must be established and reviewed."
+      "body": "This fictional test notice describes how Huurbaken GmbH would process information submitted through the enquiry form. The form stores your name, email address, phone number and preferred contact time, along with the property address, town, postcode, property type, number of units, rental status, approximate size, optional monthly rent and optional notes. We use these details to review your enquiry and contact you. Your consent for that contact is recorded with its timestamp. The enquiry also records the page where you began the form so the team understands its context. Technical security data includes a hashed IP identifier for abuse prevention; the raw IP address is not stored. This website uses no analytics, advertising pixels or campaign tracking. Your language choice is remembered with a functional preference cookie; temporary session storage may carry the start details you entered into the full form. If you use address suggestions, the partial address you type is sent to Photon, an external search service using OpenStreetMap data, to return matching places. Personal data is not sold to third parties. Email is used to route the enquiry internally and send you a receipt confirmation. This test project has no real data controller or privacy contact in place. No retention period has been configured in this example; before real use, the purpose, legal basis, retention periods, rights and contact details must be established and reviewed."
     },
     "terms": {
       "title": "Terms",
@@ -477,6 +485,8 @@
       "description": "This page could not be loaded properly. Please try again.",
       "retry": "Try again"
     },
-    "loading": { "label": "Loading page" }
+    "loading": {
+      "label": "Loading page"
+    }
   }
 }

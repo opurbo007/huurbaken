@@ -7,6 +7,7 @@ import { useForm } from "react-hook-form";
 import { Button } from "@/components/button";
 import { Card } from "@/components/card";
 import { Checkbox, Input, Select, Textarea } from "@/components/form-fields";
+import { AddressAutocomplete } from "@/components/address-autocomplete";
 import { Stepper } from "@/components/stepper";
 import { useRouter } from "@/i18n/routing";
 import {
@@ -63,8 +64,10 @@ export function ContactRequestForm() {
     register,
     handleSubmit,
     getValues,
+    watch,
     setError,
     setValue,
+    clearErrors,
     trigger,
     formState: { errors, isSubmitting },
   } = useForm<LeadFormInput, undefined, LeadSubmission>({
@@ -133,6 +136,8 @@ export function ContactRequestForm() {
   async function goNext() {
     const valid = await trigger(stepFields[step - 1], { shouldFocus: true });
     if (valid) {
+      // Zod evaluates every step; clear hidden-field errors before continuing.
+      clearErrors();
       setApiError(null);
       setStep((current) => Math.min(current + 1, 3));
     }
@@ -227,11 +232,12 @@ export function ContactRequestForm() {
             {t("steps.property")}
           </h2>
           <div className="grid gap-5 sm:grid-cols-2">
-            <Input
+            <AddressAutocomplete
               label={field("address.label")}
               hint={field("address.hint")}
-              autoComplete="street-address"
-              {...register("address")}
+              registration={register("address")}
+              value={watch("address")}
+              setValue={setValue}
               error={errors.address?.message}
             />
             <Input
